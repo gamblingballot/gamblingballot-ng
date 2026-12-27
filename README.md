@@ -2,7 +2,7 @@
 
 70 betting sites and online casinos licensed by the Lagos State regulator (LSLGA), rated by players in Nigeria. No affiliate links, no paid places. 18+ only.
 
-**[Website](https://rankup-webdev.github.io/gamblingballot-ng/)** · **[Open the app](https://gamblingballot-ng.pages.dev/)** · [Lagos State Lotteries and Gaming Authority (LSLGA)](https://lslga.org/list-of-licenced-operators-by-lagos-state-lotteries-and-gaming-authority/)
+**[Website](https://rankup-webdev.github.io/gamblingballot-ng/)** · **[Open the app](https://gamblingballot-ng.pages.dev/)** · **[Telegram: @GamblingBallotBot](https://t.me/GamblingBallotBot?startapp)** · [Lagos State Lotteries and Gaming Authority (LSLGA)](https://lslga.org/list-of-licenced-operators-by-lagos-state-lotteries-and-gaming-authority/)
 
 > Gambling is paid entertainment, and over time the operator wins. Set a limit first, never chase losses, never borrow to play. 18+ only. If gambling stops being fun, free and confidential help is available: [Gamble Alert](https://gamblealert.org/) (+234 705 889 0073)
 
