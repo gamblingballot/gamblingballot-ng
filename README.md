@@ -30,6 +30,12 @@ SafePlay is the self-exclusion scheme for licensed gaming platforms in Lagos Sta
 
 Gamble Alert offers support for problem gambling and lists +234 705 889 0073 as a toll-free number.
 
+## 70 licensed brands in the registry
+
+1Win · 1xBet · 21Bet · 22Bet · 8XBet · AccessBet · Afrobet365 · Afropari · Alsbets · Bangbet · Batway · Bet Central · Bet7k · Bet999 · Bet9ja · Betano · Betato · Betblitz · Betcamp · BetGoka · Betgr8 · Betjara · Betoba · betPawa · Betpikr · BetWgb · Betwinner · Bit9ja · Bloomingbet · BN.Game · Casongo · Champbet · Easywinbet · Euromatch · Fola777 · Football.com · Fortebet · Ginjabet · Helabet · Herobet · iLotbet · Klembet · Linebet · LiveScore Bet · Lottomania · Luckybet · Melbet · Mojabet · MSport · NGBET · NGRBets · OkingBet · Paripesa · PasaBet · Playnaija · Punterclash · R9Bet · Sabibet · Score7Bet · Spade · SportyBet · Supabets · Surebet247 · ToSport · Tradabets · VivaBet · Waje Game · Winpesa · Zeuskybet · ZinGame
+
+Source: Lagos State Lotteries and Gaming Authority (LSLGA), checked on 27 December 2026. The order is alphabetical, and a place on the list is not a recommendation.
+
 ## How the player rating works
 
 The app deals the brands as a deck of cards and asks one question about each: would you recommend it? Swipe right for yes, left for no, and down if you have never played there. A brand you have not played with is left out of the count, so nobody has to guess. The website shows the current top ten, read live from the app.
